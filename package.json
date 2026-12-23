@@ -1,0 +1,11 @@
+{
+  "name": "ksense-assessment",
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "test": "node --test",
+    "start": "node --env-file=.env src/index.js",
+    "submit": "node --env-file=.env src/index.js --submit"
+  }
+}
